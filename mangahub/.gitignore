@@ -1,0 +1,11 @@
+# SQLite files are created at startup; never submit them.
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.env
+# go build output
+*.exe
+/server
+/catalog
+/client
